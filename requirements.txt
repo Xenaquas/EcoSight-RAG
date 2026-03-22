@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+faiss-cpu
+pypdf
+PyMuPDF
+streamlit
+fastapi
+uvicorn
+starlette
+sse-starlette
+llama-cpp-python
